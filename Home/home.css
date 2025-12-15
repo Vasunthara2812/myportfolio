@@ -1,0 +1,169 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+}
+
+
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+
+
+ 
+
+
+.logo-btn {
+    background: #ff5722;
+    border: none;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 18px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-btn:hover {
+    background: #e64a19;
+}
+
+h1 {
+    font-size: 55px;
+    margin: 25px 0 0;
+    line-height: 1.2;
+}
+
+h1 span {
+    font-size: 55px;
+}
+
+p {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Right section - image */
+.right-section {
+
+    display: flex;
+    justify-content: center;
+    object-fit: cover;
+    padding: 50px;
+}
+
+.profile-img {
+    width: 90%;
+    border-radius: 10px;
+}
+.logo{
+    width: 24px;
+    height:24px;
+}
+
+
+/* ===== ABOUT SECTION WRAPPER ===== */
+.about-title,
+.about-line {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.about-line {
+    margin: 20px auto 50px;
+}
+
+/* ===== MAIN LAYOUT (GRID) ===== */
+.about-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;          /* IMPORTANT */
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 60px;
+    align-items: center;
+}
+
+/* ===== LEFT GRAPHIC (FLEX) ===== */
+.about-graphic {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    margin: auto;
+}
+
+/* ===== RIGHT TEXT ===== */
+.about-text {
+    max-width: 100%;
+}
+
+/* ===== STATS (GRID) ===== */
+.about-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin: 30px 0;
+}
+
+.stat h3 {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+/* ===== LANGUAGES (FLEX) ===== */
+.languages {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* ===== SAFETY NET ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .about-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .about-stats {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+
+
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+
+
+    .left-section, .right-section {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+}
